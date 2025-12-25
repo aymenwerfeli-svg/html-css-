@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <span id="afficher"></span>
+    <script>
+        mois=["janv","fev","mars","avril","may","juin","july","augest","september","octobre","nov","decembre"];
+        n=parseInt(prompt("entrez le numero de mois"));
+        if (isNaN(n)|| n<1 || n>12)(            
+       
+            document.getElementById("afficher").innerText="veuillez le numero de mois ")
+        else {
+            document.getElementById("afficher").innerText="le mois est "+mois(n-1);}
+
+    </script>
+</body>
+</html>

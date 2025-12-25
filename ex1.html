@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form>
+    <div>
+        <label >nom</label>
+        <input type="text"name=""placeholder="saisir votre nom" required id="nom">
+        <small class="error"></small>
+    </div>
+    <div>
+        <label >prenom</label>
+        <input type="text"name="" placeholder="saisir votre prenom" required id="prenom">
+        <small class="error"></small>
+
+    </div>
+    <div> 
+        <label >sexe</label>
+        <input type="radio"name="sexe" id="H">
+        <label form="H">H</label>
+        <small class="error"></small>
+
+       <input type="radio"name="sexe" id="f">
+       <label form="F">F</label>
+       <small class="error"></small>
+
+    </div>
+    <div>
+        <label>sans emploi </label>
+        <input type="checkbox"name="emploi" id="emploi">
+                <small class="error"></small>
+
+    </div>
+    <div>
+        <label for="data">date de naissance </label>
+        <input type="date" id="date" >
+        <label for="ville"></label>
+        <select name="ville" id="ville">
+            <option value="">selectionner votre ville</option>
+            <div><option value="bizerte">bizerte</option>
+             <option value="ariana">ariana</option>
+              <option value="tunis">tunis</option>
+               <option value="nabeul">nabeul</option>
+            </div>
+        </select>
+    </div>
+    <button type="button" onclick="afficher()">phrase</button>
+    <div>
+        <textarea name="phrase" cols="100" rows="10"></textarea>
+        <small class="error"></small>
+
+    </div>
+    
+</form>
+<script src="controle.js"></script>
+</body>
+</html>
